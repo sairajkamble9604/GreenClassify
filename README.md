@@ -1,4 +1,3 @@
-
 # 🌱 GreenClassify
 
 ## Deep Learning-Based Vegetable Image Classification System
@@ -110,10 +109,10 @@ Training automatically stopped at **Epoch 9** to prevent overfitting.
 
 ## 📊 Model Performance
 
-| Metric              | Value     |
-| ------------------- | --------- |
-| Training Accuracy   | ~96%      |
-| Validation Accuracy | ~93–94%   |
+| Metric              | Value           |
+| ------------------- | --------------- |
+| Training Accuracy   | ~96%            |
+| Validation Accuracy | ~93–94%        |
 | Test Accuracy       | **92.9%** |
 
 ---
@@ -138,7 +137,8 @@ Due to GitHub's file size limitation (100MB), the trained model file
 `vegetable_classification.h5` is hosted externally.
 
 🔗 **Download Model Here:**
-[https://drive.google.com/file/d/1RhBmEipvR9Z1Z5zac9OpbuiI8ogxrItb/view?usp=sharing](https://drive.google.com/file/d/1RhBmEipvR9Z1Z5zac9OpbuiI8ogxrItb/view?usp=sharing)
+https://drive.google.com/file/d/1C3plh5ecJ0w_nSakTDUow0x-eu3olHgD/view?usp=drive_link
+
 
 After downloading, place the model file in the project **root directory** before running the application.
 
@@ -180,7 +180,7 @@ GreenClassify/
 ### 1️⃣ Clone Repository
 
 ```
-git clone https://github.com/Digvijay1009/GreenClassify.git
+git clone  https://github.com/sairajkamble9604/GreenClassify.git
 cd GreenClassify
 ```
 
@@ -243,8 +243,7 @@ http://127.0.0.1:5000/
 
 ## 👨‍💻 Author
 
-**Digvijay**
+**Sairaj**
 Deep Learning & Computer Vision Project
 
 ---
-
